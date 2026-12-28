@@ -1,0 +1,1 @@
+print("Day 1 - Python + VS Code + GitHub is Live!")
